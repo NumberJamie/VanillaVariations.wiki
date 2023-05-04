@@ -1,5 +1,22 @@
 # Amaranth
 ![2023-05-04_15 03 44](https://user-images.githubusercontent.com/107616375/236223230-d0c67f20-e370-4fc4-bbfb-3e509828fa35.png)
+Amaranth seeds can be found when breaking dead roots. Dead roots can be found on top of netherrack.
+## Foods
+All amaranth foods give the fire resistance status effect. 
+* Amaranth
+* Amaranth pie
+* Amaranth soup
+* Amaranth salad
+* Amaranth bread
+## Combat
+The Amaranth crop rarely drops amaranth essence, the essence can be used to craft amaranth fused tools and armor.
+* Fused Amaranth helmet
+* Fused Amaranth helmet
+* Fused Amaranth helmet
+* Fused Amaranth helmet
+* Fused Amaranth helmet
+* Fused Amaranth helmet
+* Fused Amaranth helmet
 
 # Soul sprout
 ![2023-05-04_15 17 24](https://user-images.githubusercontent.com/107616375/236223387-e4345350-6b03-4b81-86bc-47aa647cd58f.png)
