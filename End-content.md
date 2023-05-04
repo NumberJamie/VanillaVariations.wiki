@@ -6,3 +6,6 @@ Can be found everywhere in the end on end soil.
 #### Nature
 * Ender roots
 * Blossoming roots
+#### Foods
+Randomly teleports you just like Chorus fruit
+* Chorus fruit pie
