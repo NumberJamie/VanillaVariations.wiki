@@ -12,7 +12,7 @@ Can be crafted with leather and iron
 
 # Salt
 ![2023-05-04_15 34 03](https://user-images.githubusercontent.com/107616375/236224935-13f3d33c-0c22-4a26-8d6d-cfa2d0de9022.png)
-Salt can oxidize copper by interacting with salt rock onto the copper block
+Salt can oxidize copper by interacting with salt rock onto the copper block. Can be found below y level 0
 #### Blocks/items
 * Salt rock
 * Salt rock block
