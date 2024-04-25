@@ -1,5 +1,5 @@
 # Amaranth
-![2023-05-04_15 03 44](https://user-images.githubusercontent.com/107616375/236223230-d0c67f20-e370-4fc4-bbfb-3e509828fa35.png)
+![2024-04-25_20 19 08](https://github.com/NumberJamie/VanillaVariations/assets/107616375/129164ac-67c4-4393-aeb7-4e4d532578be)
 Amaranth seeds can be found when breaking dead roots. Dead roots can be found on top of netherrack.
 ### Nature
 * Dead roots
@@ -9,6 +9,7 @@ Amaranth seeds can be found when breaking dead roots. Dead roots can be found on
 All amaranth foods give the fire resistance status effect. 
 * Amaranth
 * Amaranth pie
+* Amaranth cookie
 * Amaranth soup
 * Amaranth salad
 * Amaranth bread
@@ -45,7 +46,7 @@ Using soul essence you can craft the fused soul armor set. When wearing the full
 * Fused soul boots
 
 # Ginger
-![2023-05-04_15 09 31](https://user-images.githubusercontent.com/107616375/236223610-e585ea12-d01e-4b5e-bb55-34f6d93e240a.png)
+![2024-04-25_20 08 23](https://github.com/NumberJamie/VanillaVariations/assets/107616375/ba53f0d3-8a0c-4a2a-b72f-531a7525227c)
 Ginger drops from wild ginger found on top of basalt.
 ### Nature
 * Wild ginger
