@@ -1,5 +1,5 @@
 # Reinforced leather
-![2023-05-04_15 35 48](https://user-images.githubusercontent.com/107616375/236224868-a9e7f0f1-4915-48d0-831c-67ce07b60e47.png)
+![2024-04-25_20 21 35](https://github.com/NumberJamie/VanillaVariations/assets/107616375/2f09715e-4574-4676-a5fb-b755ded101a9)
 Can be crafted with leather and iron
 #### Blocks/items
 * Reinforced leather
@@ -11,14 +11,14 @@ Can be crafted with leather and iron
 * Reinforced leather boots
 
 # Salt
-![2023-05-04_15 34 03](https://user-images.githubusercontent.com/107616375/236224935-13f3d33c-0c22-4a26-8d6d-cfa2d0de9022.png)
+![2024-04-25_20 23 26](https://github.com/NumberJamie/VanillaVariations/assets/107616375/ca725fb7-23ef-4890-8a9d-480687f6dd0a)
 Salt can oxidize copper by interacting with salt rock onto the copper block. Can be found below y level 0
 #### Blocks/items
 * Salt rock
 * Salt rock block
 
 # Cabbage
-![2023-05-04_15 27 00](https://user-images.githubusercontent.com/107616375/236224993-00bbe66d-d111-4f97-88b7-1733ef52ddfb.png)
+![2024-04-25_20 28 55](https://github.com/NumberJamie/VanillaVariations/assets/107616375/b63880f8-7e23-4099-9082-35d1bd421017)
 Cabbage seeds drop from wild cabbage which can be found in the plains biome
 #### Blocks/items
 * Cabbage seeds
@@ -32,7 +32,7 @@ Cabbage seeds drop from wild cabbage which can be found in the plains biome
 * Meat salad
 
 # Walnut wood
-![2023-05-04_15 23 05](https://user-images.githubusercontent.com/107616375/236225028-50837d22-a4d0-47ac-9c54-0ad1393f9046.png)
+![2024-04-25_20 31 31](https://github.com/NumberJamie/VanillaVariations/assets/107616375/6bea04bb-4b4b-451b-96d3-46d2a8f8034b)
 Walnut trees can be found in the plains biome
 #### Blocks
 * Walnut sapling
