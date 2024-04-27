@@ -1,3 +1,10 @@
+# Water lily
+![2024-04-27_21 38 39](https://github.com/NumberJamie/VanillaVariations/assets/107616375/b8a90997-0c46-42b1-9517-eca454eaf5da)
+Waterlilies can be found in a swamp biome. You can shear waterlilies to get sporeblossoms, you can craft a water lily by adding a spore blossom and a water lily pad together.
+#### Blocks/items
+* Water lily
+* Water lily pad
+
 # Reinforced leather
 ![2024-04-25_20 21 35](https://github.com/NumberJamie/VanillaVariations/assets/107616375/2f09715e-4574-4676-a5fb-b755ded101a9)
 Can be crafted with leather and iron
@@ -30,6 +37,16 @@ Cabbage seeds drop from wild cabbage which can be found in the plains biome
 * Salmon salad
 * Garden salad
 * Meat salad
+
+# Red cabbage
+![2024-04-27_21 41 27](https://github.com/NumberJamie/VanillaVariations/assets/107616375/f7701d33-a058-4297-aec4-0235f5d6719d)
+Red cabbage can be crafted with 3 cabbage and one red dye.
+#### Blocks/Items
+* Red cabbage
+* Red cabbage roll
+* Red cabbage soup
+* Red cabbage pork stew
+* Red cabbage mash
 
 # Walnut wood
 ![2024-04-25_20 31 31](https://github.com/NumberJamie/VanillaVariations/assets/107616375/6bea04bb-4b4b-451b-96d3-46d2a8f8034b)
